@@ -1,3 +1,5 @@
+Projeto independente de portfólio, criado para uma candidatura. Sem vínculo com a Whirlpool. Dados simulados.
+
 # Whirlpool AI Operations Hub 🚀
 ### Multi-Agent Intelligence, BigQuery Vector Search & Governance (Vertex AI)
 
