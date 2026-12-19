@@ -4,10 +4,6 @@ Projeto independente de portfólio, criado para uma candidatura. Sem vínculo co
 ### Multi-Agent Intelligence, BigQuery Vector Search & Governance (Vertex AI)
 
 > Projeto desenvolvido sob medida para os requisitos da posição de **AI Analyst (Information Systems)** da **Whirlpool Corporation**, demonstrando na prática o desenvolvimento e implantação de soluções de IA Generativa, agentes autônomos/colaborativos, pipelines no BigQuery e governança corporativa de dados.
-> 
-> 🌐 **Acesse a Aplicação Online no Cloud Run:**  
-> 👉 [https://whirlpool-ai-portal-862130051262.us-central1.run.app](https://whirlpool-ai-portal-862130051262.us-central1.run.app)  
-> 📖 **Swagger API Docs:** [https://whirlpool-ai-portal-862130051262.us-central1.run.app/docs](https://whirlpool-ai-portal-862130051262.us-central1.run.app/docs)
 
 ---
 
@@ -103,7 +99,7 @@ O projeto inclui uma aplicação web corporativa completa em **HTML5, CSS3 e Jav
 whirlpool-ai-hub/
 ├── frontend/                  # Aplicação Web (HTML5/CSS3/JS/Mermaid.js)
 │   ├── index.html             # Interface do Portal do Colaborador
-│   ├── css/style.css          # Estilização no Design System Whirlpool
+│   ├── css/style.css          # Estilização
 │   └── js/app.js              # Gravação de microfone, render Mermaid e API fetch
 ├── src/
 │   ├── api/
